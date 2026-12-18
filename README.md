@@ -9,7 +9,7 @@ This repository contains the SOLIDWORKS design files for **F2F**, a robotic face
 <p align="center">
   <a href="assets/F2F-Assembly.mp4"><img src="assets/F2F-Assembly.gif" alt="F2F assembly animation, from the base and mouth linkages to the eyes, eyebrows, and rear shell" width="640"></a>
   <br>
-  <a href="assets/F2F-Assembly.mp4">Full video with sound (MP4 · 1080p · 10 seconds)</a>
+  <a href="assets/F2F-Assembly.mp4">Full video with sound (MP4 · 1080p · 13 seconds)</a>
 </p>
 
 The animation shows how the mechanisms fit together. The paths illustrate the assembly and are not a verified installation sequence.

@@ -2,6 +2,8 @@
 
 This repository contains the SOLIDWORKS design files for **F2F**, a robotic face with mechanisms for moving the eyebrows, eyes, eyelids, lips, and jaw.
 
+**Code: Coming soon.**
+
 ## Assembly animation
 
 <p align="center">
